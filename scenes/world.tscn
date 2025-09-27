@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://bxb1iecu6lrio"]
+
+[sub_resource type="TileSet" id="TileSet_e5uuo"]
+
+[node name="world" type="Node2D"]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="."]
+tile_set = SubResource("TileSet_e5uuo")
